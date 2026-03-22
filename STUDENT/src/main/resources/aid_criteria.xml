@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    aid_criteria.xml
+    Auto-screening eligibility rules for the Student Financial Aid Manager.
+    These mirror the database Aid_Programs table and serve as a human-readable reference.
+-->
+<aidCriteria>
+
+    <program id="1">
+        <name>Academic Excellence Award</name>
+        <type>SCHOLARSHIP</type>
+        <maxAmount>5000.00</maxAmount>
+        <totalBudget>50000.00</totalBudget>
+        <minGPA>3.8</minGPA>
+        <incomeThreshold>0</incomeThreshold>  <!-- No income cap -->
+        <eligibleMajors>ALL</eligibleMajors>
+        <description>Merit-based scholarship for students with GPA 3.8 or above.</description>
+    </program>
+
+    <program id="2">
+        <name>STEM Excellence Scholarship</name>
+        <type>SCHOLARSHIP</type>
+        <maxAmount>8000.00</maxAmount>
+        <totalBudget>80000.00</totalBudget>
+        <minGPA>3.5</minGPA>
+        <incomeThreshold>0</incomeThreshold>
+        <eligibleMajors>Computer Science,Engineering,Mathematics,Physics,Chemistry,Biology</eligibleMajors>
+        <description>For STEM majors maintaining a 3.5+ GPA.</description>
+    </program>
+
+    <program id="3">
+        <name>State Need-Based Grant</name>
+        <type>GRANT</type>
+        <maxAmount>3000.00</maxAmount>
+        <totalBudget>30000.00</totalBudget>
+        <minGPA>2.0</minGPA>
+        <incomeThreshold>45000.00</incomeThreshold>
+        <eligibleMajors>ALL</eligibleMajors>
+        <description>Need-based grant for families earning under $45,000 per year.</description>
+    </program>
+
+    <program id="4">
+        <name>Federal Subsidized Loan</name>
+        <type>LOAN</type>
+        <maxAmount>5500.00</maxAmount>
+        <totalBudget>500000.00</totalBudget>
+        <minGPA>2.0</minGPA>
+        <incomeThreshold>60000.00</incomeThreshold>
+        <eligibleMajors>ALL</eligibleMajors>
+        <description>Federal loan with subsidized interest for eligible students.</description>
+    </program>
+
+    <program id="5">
+        <name>Arts &amp; Humanities Grant</name>
+        <type>GRANT</type>
+        <maxAmount>2500.00</maxAmount>
+        <totalBudget>25000.00</totalBudget>
+        <minGPA>3.0</minGPA>
+        <incomeThreshold>0</incomeThreshold>
+        <eligibleMajors>English,History,Philosophy,Art,Music,Theater</eligibleMajors>
+        <description>Grant for students in Arts and Humanities programs.</description>
+    </program>
+
+</aidCriteria>
